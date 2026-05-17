@@ -1,0 +1,6 @@
+pandas
+numpy
+nltk
+tensorflow
+scikit-learn
+re
